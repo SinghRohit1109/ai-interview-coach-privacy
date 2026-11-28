@@ -1,4 +1,4 @@
-# AI Interview Coach privacy policy
+# PrepRound privacy policy
 
 This folder is ready to publish with GitHub Pages. The public page is `index.html`.
 
