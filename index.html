@@ -10,7 +10,12 @@
     * { box-sizing:border-box; }
     body { margin:0; font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
     header { padding:56px 24px; color:#fff; background:linear-gradient(135deg,#14213d,#6047f5); }
-    header div, main { width:min(860px,100%); margin:auto; }
+    header .header-inner, main { width:min(860px,100%); margin:auto; }
+    .header-inner { display:flex; align-items:center; gap:34px; }
+    .brand { display:flex; flex:0 0 auto; flex-direction:column; align-items:center; gap:9px; min-width:132px; }
+    .brand img { width:88px; height:88px; border-radius:24px; object-fit:cover; }
+    .brand-name { font-size:1.55rem; font-weight:800; letter-spacing:-.03em; }
+    .policy-heading { padding-left:34px; border-left:2px solid rgba(255,255,255,.38); }
     h1 { margin:0 0 8px; font-size:clamp(2rem,6vw,3.4rem); line-height:1.1; }
     header p { margin:0; opacity:.85; }
     main { padding:28px 20px 64px; }
@@ -20,13 +25,25 @@
     a { color:var(--accent); }
     .note { padding:15px 18px; border-left:4px solid var(--accent); border-radius:8px; background:#eeebff; }
     footer { text-align:center; color:var(--muted); }
+    @media (max-width:600px) {
+      header { padding:40px 24px; }
+      .header-inner { align-items:flex-start; flex-direction:column; gap:24px; }
+      .brand { align-items:flex-start; min-width:0; }
+      .policy-heading { width:100%; padding:22px 0 0; border-top:1px solid rgba(255,255,255,.38); border-left:0; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <div>
-      <h1>Privacy Policy</h1>
-      <p>AI Interview Coach · Effective 28 November 2026</p>
+    <div class="header-inner">
+      <div class="brand">
+        <img src="prepround-logo.png" alt="PrepRound logo" width="64" height="64">
+        <span class="brand-name">PrepRound</span>
+      </div>
+      <div class="policy-heading">
+        <h1>Privacy Policy</h1>
+        <p>Effective 28 November 2026</p>
+      </div>
     </div>
   </header>
   <main>
